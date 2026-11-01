@@ -1,4 +1,4 @@
-# Boundary-element-method-for-electrostatic-energy-of-a-solute-in-electrolyte-solutions
+# Boundary-element-method-for-electrostatic-energy-of-a-solute-solvated-in-electrolyte-solutions
 This folder contains fortran codes which  use the boundary element method (BEM) and  Debye-Hückel(DH) type response theory to 
 evaluate the electric potential and  the electrostatic energy of a solute in an electrolyte.
 The DH theory uses single DH response mode to evaluate  the  electrostatic energy.
