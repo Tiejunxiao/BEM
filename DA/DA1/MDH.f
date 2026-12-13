@@ -106,7 +106,7 @@ C***  when x1>0, we use  t1(ax) =0.0822 + (0.4177-0.2726*Exp(-1.7358*ax))/(ax+0.
 
 C***  The bulk linear coefficient is used for prescription MDH-A.
 C***    0.50-0.1952*i  is the bulk linear coefficient for the DH mode with DH parameter xk=0.5846+0.7673*i.
-       CDH= cmplx(0.50,-0.1952) 
+       CDH= cmplx(0.50,-0.1949) 
 
 C**   C343(1:3,i) is the x,y,z coordinate of charged site i, C343(4,i) is the charge number the charged site i
         do 30 i=1,nc
